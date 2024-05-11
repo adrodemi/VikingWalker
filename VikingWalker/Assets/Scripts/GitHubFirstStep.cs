@@ -15,4 +15,9 @@ public class GitHubFirstStep : MonoBehaviour
     {
         
     }
+    public void FirstCompSayHello()
+    {
+        Debug.Log("");
+    }
+
 }
